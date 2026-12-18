@@ -79,4 +79,27 @@ These results indicate that the relationships between attendance, salary, experi
 ```text
 Week-03-Data-Visualization/
 │
-├── Dashboard
+├── Dashboard/
+├── Dataset/
+├── Visualizations/
+├── HR_Week3_Visualization_Report.docx
+└── README.md
+```
+
+## 9. Deliverables
+
+- Cleaned HR employee dataset
+- HR analytics dashboard files (if included)
+- HR data visualization charts
+- Week 03 visualization and reporting document
+
+## 10. Conclusion
+
+Week 03 provided practical experience in visualizing and interpreting HR employee data. The charts and analytical report helped present employee distribution, attendance, and performance information in an understandable format. This task strengthened data visualization and reporting skills and provided a foundation for predictive analytics in Week 04.
+
+---
+
+**Internship:** HR Data Analyst Internship  
+**Task:** Week 03 – Data Visualization and Reporting  
+**Repository:** HR-Data-Analyst-Internship  
+**Status:** Completed
