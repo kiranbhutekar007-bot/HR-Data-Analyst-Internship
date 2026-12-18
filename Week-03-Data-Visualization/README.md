@@ -1,71 +1,82 @@
 # Week 03 – Data Visualization and Reporting
 
-## Overview
+## 1. Overview
 
-This week focuses on transforming HR statistical analysis results into meaningful visualizations and developing an HR Analytics Dashboard.
+Week 03 of the HR Data Analyst Internship focused on transforming cleaned HR employee data into meaningful visualizations and reports. The objective was to understand employee distribution, departmental trends, performance ratings, and attendance patterns through graphical analysis.
 
-The objective is to present complex employee data in a simple, interactive, and understandable format to support data-driven HR decision-making.
+This task helped develop practical skills in HR data interpretation, visualization, dashboard presentation, and reporting.
 
-## Objectives
+## 2. Objectives
 
-- Develop an HR Analytics Dashboard.
-- Visualize employee distribution by gender.
-- Analyze department-wise employee distribution.
-- Examine employee performance ratings.
-- Analyze employee attendance patterns.
-- Study the relationship between attendance and performance.
-- Create a correlation heatmap for numerical HR variables.
-- Prepare a detailed analytical report.
+- Create meaningful visualizations from the cleaned HR dataset.
+- Analyze employee distribution across departments and genders.
+- Understand employee performance rating patterns.
+- Examine attendance percentage distribution.
+- Explore the relationship between attendance and performance.
+- Present important findings through visualizations and a structured report.
 
-## Dataset
+## 3. Dataset Description
 
-**Dataset:** HR_Employee_Cleaned_Data.csv
+**Dataset:** `HR_Employee_Cleaned_Data.csv`
 
-- Total Records: 150 employees
-- Total Attributes: 11
+The dataset contains information about 150 employees and 11 attributes.
 
-## Tools and Technologies
+| Attribute | Description |
+|---|---|
+| Employee_ID | Unique employee identification |
+| Name | Employee name |
+| Age | Employee age |
+| Gender | Employee gender |
+| Department | Department name |
+| Job_Role | Employee job role |
+| Joining_Date | Date of joining |
+| Salary | Employee salary |
+| Performance_Rating | Employee performance score |
+| Experience_Years | Years of experience |
+| Attendance_Percentage | Employee attendance percentage |
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Streamlit
-- Jupyter Notebook / VS Code
+## 4. Tools and Technologies
 
-## Visualizations Developed
+- Python – Data analysis and visualization (where applicable)
+- Microsoft Excel – Data handling (where applicable)
+- Matplotlib / Seaborn – Chart creation (where applicable)
+- HR cleaned dataset – Data source
 
-1. Employee Distribution by Gender – Pie Chart
-2. Department-wise Employee Distribution – Bar Chart
-3. Employee Performance Rating – Bar Chart
-4. Attendance Analysis – Histogram
-5. Attendance vs Performance – Scatter Plot
-6. HR Correlation Analysis – Heatmap
+## 5. Visualizations Created
 
-## Key Statistical Findings
+The following visualizations were prepared for HR data analysis:
 
-| Variable Relationship | Correlation |
+1. Gender-wise Employee Distribution
+2. Department-wise Employee Distribution
+3. Performance Rating Distribution
+4. Employee Attendance Analysis
+5. Attendance vs. Performance Analysis
+6. Correlation Heatmap
+
+## 6. Key Statistical Findings
+
+The following correlation results were obtained during the Week 02 statistical analysis and used as supporting context for Week 03.
+
+| Relationship | Correlation |
 |---|---:|
 | Attendance vs Performance | -0.0242 |
 | Experience vs Performance | -0.1129 |
 | Salary vs Performance | 0.0632 |
 | Age vs Experience | 0.4170 |
 
-These findings help understand relationships between employee characteristics and HR performance indicators.
+These results indicate that the relationships between attendance, salary, experience, and performance were weak in this dataset. Age and experience showed a moderate positive relationship.
 
-## Repository Contents
+## 7. Key Learning Outcomes
 
-- `Dataset/` – Cleaned HR dataset.
-- `Code/` – Python source code.
-- `Dashboard/` – Dashboard exports.
-- `Screenshots/` – Visualization and dashboard evidence.
-- `Report/` – Detailed Week 3 report in PDF and Word formats.
+- Learned how to present HR data using visualizations.
+- Improved understanding of employee distribution and performance patterns.
+- Developed skills in interpreting charts and identifying trends.
+- Understood how visual reporting supports HR decision-making.
+- Improved data presentation and analytical reporting skills.
 
-## Outcome
+## 8. Repository Structure
 
-Developed an HR visualization and reporting workflow to communicate employee data insights through charts, statistical findings, and dashboard-based reporting.
-
-## Internship Progress
-
-**Week 03: Completed – Data Visualization & Reporting**
+```text
+Week-03-Data-Visualization/
+│
+├── Dashboard
