@@ -1,0 +1,2 @@
+Model,Accuracy,Balanced_Accuracy,Macro_Precision,Macro_Recall,Macro_F1_Score
+Random Forest,0.3,0.2,0.18409090909090908,0.16,0.17101449275362318

@@ -1,0 +1,40 @@
+Feature,Importance
+num__Attendance_Percentage,0.1552511720924693
+num__Experience_Years,0.13830322805644346
+num__Salary,0.11819410104523781
+num__Age,0.10258338555502824
+cat__Job_Role_Financial Analyst,0.06032112612632808
+cat__Job_Role_Process Analyst,0.04786063358170648
+cat__Gender_Non-binary,0.04037818399417515
+cat__Department_Finance,0.0377236035171086
+cat__Gender_Male,0.03641754636308648
+cat__Department_Operations,0.03627455679280024
+cat__Gender_Prefer not to say,0.024141268753818553
+cat__Department_Marketing,0.023172761624975752
+cat__Gender_Female,0.022953951497577667
+cat__Department_Sales,0.017312059130113956
+cat__Job_Role_Digital Marketing Analyst,0.013494524807623243
+cat__Job_Role_Team Lead,0.011932659398679244
+cat__Department_HR,0.011766431710840606
+cat__Job_Role_Business Development Associate,0.011594170936973352
+cat__Job_Role_Payroll Executive,0.011538948235243634
+cat__Job_Role_Content Specialist,0.00776248364249605
+cat__Job_Role_Marketing Executive,0.007226170246378478
+cat__Department_IT,0.0068395903628200964
+cat__Job_Role_Accountant,0.006468936486818135
+cat__Job_Role_Recruiter,0.0064457322716913144
+cat__Department_sales,0.006111111384582235
+cat__Job_Role_Account Manager,0.005415570167189714
+cat__Job_Role_Data Analyst,0.004835996861597768
+cat__Job_Role_HR Executive,0.004835737668047644
+cat__Job_Role_Software Developer,0.004300053772266917
+cat__Job_Role_HR Analyst,0.004245672060769059
+cat__Job_Role_System Administrator,0.003334737185638674
+cat__Department_operations,0.003216837947446357
+cat__Job_Role_Sales Executive,0.0029271248129199047
+cat__Job_Role_Operations Executive,0.0020496262859503998
+cat__Department_Hr,0.0010114569762366648
+cat__Department_FINANCE,0.0006678930106259503
+cat__Department_hr,0.0005247715328131282
+cat__Department_it,0.0003391415849864406
+cat__Job_Role_IT Support Analyst,0.0002270425184952414
